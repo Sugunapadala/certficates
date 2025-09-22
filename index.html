@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate Auth Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<center>
+<body>
+  <div class="container">
+    <h1>🏆 Certificate Upload</h1>
+    <form id="certForm">
+      <input type="text" id="name" placeholder="Name" required><br>
+      <input type="text" id="course" placeholder="Course" required><br>
+      <input type="date" id="date" required><br>
+      <input type="file" id="file"><br><br>
+      <button type="submit">Add Certificate</button>
+    </form>
+
+    <h2>📜 Dashboard</h2>
+    <div id="dashboard">
+      <!-- Certificates will appear here as cards -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</center>
+</body>
+</html>
